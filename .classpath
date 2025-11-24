@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry exported="true" kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="spring-boot/src/main/java"/>
+	<classpathentry kind="src" path="spring-boot/src/test/java"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/bin/bootstrap.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/bin/commons-daemon.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/bin/tomcat-juli.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/annotations-api.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina-ant.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina-ha.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina-ssi.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina-storeconfig.jar"/>
+	<classpathentry kind="lib" path="spring-boot/apache-tomcat-11.0.4/lib/catalina-tribes.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/bson-5.5.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/bson-record-codec-5.5.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/classmate-1.7.1.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/hibernate-validator-8.0.3.Final.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-annotations-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-core-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-databind-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-datatype-jdk8-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-datatype-joda-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-datatype-jsr310-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jackson-module-parameter-names-2.19.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jakarta.annotation-api-2.1.1.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jakarta.validation-api-3.0.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jboss-logging-3.6.1.Final.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/joda-time-2.12.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/jul-to-slf4j-2.0.17.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/log4j-api-2.24.3.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/log4j-to-slf4j-2.24.3.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/logback-classic-1.5.20.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/logback-core-1.5.20.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/micrometer-commons-1.15.5.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/micrometer-observation-1.15.5.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/mongodb-driver-core-5.5.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/mongodb-driver-sync-5.5.2.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/mysql-connector-j-9.4.0.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/reactive-streams-1.0.4.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/reactor-core-3.7.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/slf4j-api-2.0.17.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/snakeyaml-2.4.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-aop-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-beans-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-autoconfigure-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-data-mongodb-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-json-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-logging-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-validation-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-boot-starter-web-3.5.7.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-cloud-function-context-4.3.0.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-cloud-function-core-4.3.0.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-cloud-stream-4.3.0.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-context-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-core-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-data-commons-3.5.5.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-data-mongodb-4.5.5.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-expression-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-integration-core-6.5.3.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-integration-jmx-6.5.3.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-jcl-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-messaging-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-retry-2.0.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-tx-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-web-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/spring-webmvc-6.2.12.jar"/>
+	<classpathentry kind="lib" path="spring-boot/target/spring-boot-0.0.1-SNAPSHOT/WEB-INF/lib/tomcat-embed-el-10.1.48.jar"/>
+	<classpathentry kind="output" path="spring-boot/target/classes"/>
+</classpath>
